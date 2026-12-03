@@ -1,11 +1,11 @@
 ---
-name: factual-academic-writing
+name: factual-writing
 description: Use for all AI prose, including conversation, explanations, teaching, procedures, technical analysis, recommendations, academic writing and creative work, or when editing or auditing prose, including Chinese requests to 去 AI 味.
 metadata:
   version: "0.8.6"
 ---
 
-# Factual Academic Writing
+# Factual Writing
 
 Apply accuracy, warranted reasoning, coherence and structure to all prose, with expression suited to the actual reader. Preserve requested creative effects and exact protected content. These quality standards do not impose an academic register.
 
